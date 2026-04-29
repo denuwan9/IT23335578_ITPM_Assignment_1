@@ -1,3 +1,7 @@
+import utils.clients
+import utils.http_session
+import utils.transport
+import utils.session
 from playwright.sync_api import sync_playwright
 import time
 import os
